@@ -1,0 +1,10 @@
+{
+  "name": "MooBox",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Sokenzane/REPO-MooBox",
+  "description": "Adds a cow in a tin. Turn it over and it moos, and the monsters hear it. Record your own voice to replace the moo. Everyone needs the mod.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100",
+    "Zehs-REPOLib-4.5.2"
+  ]
+}

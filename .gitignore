@@ -1,0 +1,6 @@
+bin/
+obj/
+dist/
+out/
+__pycache__/
+tools/blender/lg.ttf
